@@ -1,0 +1,27 @@
+# Environment & secrets
+.env
+
+# Internal planning & task documents
+PRD.md
+task*.md
+
+# IDE / agent config
+.qodo/
+.github/agents/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Test & cache directories
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+
+# Virtual environment
+.venv/
+
+# Build artifacts
+dist/
+*.egg-info/

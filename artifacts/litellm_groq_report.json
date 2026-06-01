@@ -1,0 +1,179 @@
+{
+  "generated_at": "2026-05-31T21:27:34Z",
+  "live_groq": {
+    "model": "groq/llama-3.1-8b-instant",
+    "latency_ms": 672.9,
+    "response_type": "ModelResponse",
+    "assistant_message_type": "dict",
+    "content": "Here are three short bullet points explaining the benefits of a thin runtime layer that can swap LLM providers:\n\n\u2022 **Decoupling**: Swapping LLM providers allows the runtime layer to decouple from a specific provider, reducing vendor lock-in and enabling the use of different models or services as needed.\n\n\u2022 **Flexibility and Adaptability**: This capability enables the runtime layer to adapt to changing requirements, such as switching to a more accurate or efficient model, or to accommodate new providers that emerge in the market.\n\n\u2022 **Improved Maintainability and Upgradability**: By abstracting the LLM provider,",
+    "has_tool_calls": false,
+    "assistant_message": {
+      "role": "assistant",
+      "content": "Here are three short bullet points explaining the benefits of a thin runtime layer that can swap LLM providers:\n\n\u2022 **Decoupling**: Swapping LLM providers allows the runtime layer to decouple from a specific provider, reducing vendor lock-in and enabling the use of different models or services as needed.\n\n\u2022 **Flexibility and Adaptability**: This capability enables the runtime layer to adapt to changing requirements, such as switching to a more accurate or efficient model, or to accommodate new providers that emerge in the market.\n\n\u2022 **Improved Maintainability and Upgradability**: By abstracting the LLM provider,"
+    }
+  },
+  "comparison": {
+    "input_call_ids": [
+      "call_search",
+      "call_notes",
+      "call_metrics",
+      "call_compile",
+      "call_publish"
+    ],
+    "waves": [
+      [
+        "call_search",
+        "call_notes",
+        "call_metrics"
+      ],
+      [
+        "call_compile"
+      ],
+      [
+        "call_publish"
+      ]
+    ],
+    "before_types": {
+      "tool_call_type": "ToolCall",
+      "sequential_result_type": "ToolResult"
+    },
+    "after_types": {
+      "parallel_result_type": "ToolResult",
+      "tool_message_type": "dict"
+    },
+    "sequential_elapsed_ms": 1261.46,
+    "parallel_elapsed_ms": 658.76,
+    "speedup_x": 1.91,
+    "outputs_match": true,
+    "sequential_results": [
+      {
+        "call_id": "call_search",
+        "name": "search_web",
+        "success": true,
+        "duration_ms": 452.21,
+        "output": {
+          "source": "web",
+          "query": "AI trends 2026",
+          "highlights": [
+            "smaller local models improve latency",
+            "tool orchestration is becoming a default agent feature"
+          ]
+        },
+        "error": null
+      },
+      {
+        "call_id": "call_notes",
+        "name": "read_notes",
+        "success": true,
+        "duration_ms": 352.31,
+        "output": {
+          "source": "notes",
+          "path": "notes.txt",
+          "highlights": [
+            "customers want provider portability",
+            "ops teams need stable output contracts"
+          ]
+        },
+        "error": null
+      },
+      {
+        "call_id": "call_metrics",
+        "name": "fetch_metrics",
+        "success": true,
+        "duration_ms": 252.19,
+        "output": {
+          "source": "metrics",
+          "topic": "AI trends 2026",
+          "latency_ms": 180,
+          "satisfaction_score": 91
+        },
+        "error": null
+      },
+      {
+        "call_id": "call_compile",
+        "name": "compile_brief",
+        "success": true,
+        "duration_ms": 152.55,
+        "output": "Brief assembled from web, notes, metrics. Key themes: smaller local models improve latency; customers want provider portability; satisfaction=91",
+        "error": null
+      },
+      {
+        "call_id": "call_publish",
+        "name": "publish_brief",
+        "success": true,
+        "duration_ms": 51.99,
+        "output": {
+          "status": "published",
+          "brief_preview": "Brief assembled from web, notes, metrics. Key themes: smaller local models improve latency; customers want provider port",
+          "characters": 144
+        },
+        "error": null
+      }
+    ],
+    "parallel_results": [
+      {
+        "call_id": "call_search",
+        "name": "search_web",
+        "success": true,
+        "duration_ms": 452.36,
+        "output": {
+          "source": "web",
+          "query": "AI trends 2026",
+          "highlights": [
+            "smaller local models improve latency",
+            "tool orchestration is becoming a default agent feature"
+          ]
+        },
+        "error": null
+      },
+      {
+        "call_id": "call_notes",
+        "name": "read_notes",
+        "success": true,
+        "duration_ms": 351.5,
+        "output": {
+          "source": "notes",
+          "path": "notes.txt",
+          "highlights": [
+            "customers want provider portability",
+            "ops teams need stable output contracts"
+          ]
+        },
+        "error": null
+      },
+      {
+        "call_id": "call_metrics",
+        "name": "fetch_metrics",
+        "success": true,
+        "duration_ms": 252.15,
+        "output": {
+          "source": "metrics",
+          "topic": "AI trends 2026",
+          "latency_ms": 180,
+          "satisfaction_score": 91
+        },
+        "error": null
+      },
+      {
+        "call_id": "call_compile",
+        "name": "compile_brief",
+        "success": true,
+        "duration_ms": 152.23,
+        "output": "Brief assembled from web, notes, metrics. Key themes: smaller local models improve latency; customers want provider portability; satisfaction=91",
+        "error": null
+      },
+      {
+        "call_id": "call_publish",
+        "name": "publish_brief",
+        "success": true,
+        "duration_ms": 52.21,
+        "output": {
+          "status": "published",
+          "brief_preview": "Brief assembled from web, notes, metrics. Key themes: smaller local models improve latency; customers want provider port",
+          "characters": 144
+        },
+        "error": null
+      }
+    ]
+  }
+}
